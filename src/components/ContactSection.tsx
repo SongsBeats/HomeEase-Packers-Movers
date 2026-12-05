@@ -14,38 +14,38 @@ export function ContactSection() {
       <div className="container-site grid gap-12 lg:grid-cols-12">
         <Reveal className="lg:col-span-6">
           <SectionLabel>Get in Touch</SectionLabel>
-          <h2 className="font-display text-3xl text-forest sm:text-4xl">
+          <h2 className="font-display text-3xl text-navy sm:text-4xl">
             Ready to Discuss Your Move?
           </h2>
           <p className="mt-4 max-w-md text-base leading-relaxed text-charcoal/75">
             Call or message us to share your relocation details. We are based in
-            Karmanghat and serve customers across Hyderabad.
+            Bandlaguda and serve customers across Hyderabad.
           </p>
 
           <dl className="mt-8 space-y-5 text-sm">
             <div>
-              <dt className="text-[0.65rem] font-semibold tracking-[0.16em] text-terracotta uppercase">
+              <dt className="text-[0.65rem] font-semibold tracking-[0.16em] text-amber uppercase">
                 Business
               </dt>
-              <dd className="mt-1.5 text-base text-forest">{business.name}</dd>
+              <dd className="mt-1.5 text-base text-navy">{business.name}</dd>
             </div>
             <div>
-              <dt className="text-[0.65rem] font-semibold tracking-[0.16em] text-terracotta uppercase">
+              <dt className="text-[0.65rem] font-semibold tracking-[0.16em] text-amber uppercase">
                 Address
               </dt>
               <dd className="mt-1.5 flex gap-2 text-charcoal/80">
-                <MapPin size={16} className="mt-0.5 shrink-0 text-forest" aria-hidden />
+                <MapPin size={16} className="mt-0.5 shrink-0 text-navy" aria-hidden />
                 <span>{business.address.full}</span>
               </dd>
             </div>
             <div>
-              <dt className="text-[0.65rem] font-semibold tracking-[0.16em] text-terracotta uppercase">
+              <dt className="text-[0.65rem] font-semibold tracking-[0.16em] text-amber uppercase">
                 Phone
               </dt>
               <dd className="mt-1.5">
                 <a
                   href={business.phoneTel}
-                  className="inline-flex items-center gap-2 text-base whitespace-nowrap text-forest transition-colors hover:text-terracotta"
+                  className="inline-flex items-center gap-2 text-base whitespace-nowrap text-navy transition-colors hover:text-amber"
                 >
                   <Phone size={16} aria-hidden />
                   {business.phoneDisplay}
@@ -85,9 +85,9 @@ export function ContactSection() {
         </Reveal>
 
         <Reveal className="lg:col-span-6" delay={80}>
-          <div className="flex h-full flex-col justify-between rounded-sm border border-forest/10 bg-ivory p-8">
+          <div className="flex h-full flex-col justify-between rounded-lg border border-navy/10 bg-cream p-8">
             <div>
-              <h3 className="font-display text-2xl text-forest">
+              <h3 className="font-display text-2xl text-navy">
                 Prefer to share details first?
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-charcoal/75">
@@ -101,7 +101,7 @@ export function ContactSection() {
               </Button>
               <p className="mt-4 text-xs text-charcoal/55">
                 Or visit the{' '}
-                <Link to="/contact" className="underline underline-offset-2 hover:text-forest">
+                <Link to="/contact" className="underline underline-offset-2 hover:text-navy">
                   Contact page
                 </Link>{' '}
                 for full details.

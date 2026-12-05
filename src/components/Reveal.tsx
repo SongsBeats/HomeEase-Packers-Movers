@@ -13,7 +13,7 @@ export function Reveal({ children, className = '', delay = 0 }: RevealProps) {
   return (
     <div
       ref={ref}
-      className={`reveal ${isInView ? 'reveal-visible' : ''} ${className}`}
+      className={`min-w-0 reveal ${isInView ? 'reveal-visible' : ''} ${className}`}
       style={{ transitionDelay: isInView ? `${delay}ms` : '0ms' }}
     >
       {children}

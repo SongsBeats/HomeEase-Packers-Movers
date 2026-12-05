@@ -11,7 +11,7 @@ export function MobileNavigation({ open, onClose }: MobileNavigationProps) {
   return (
     <div
       id="mobile-navigation"
-      className={`fixed inset-x-0 top-[4.25rem] bottom-0 z-40 bg-ivory transition-[visibility,opacity,transform] duration-300 lg:hidden ${
+      className={`fixed inset-x-0 top-[4.25rem] bottom-0 z-40 bg-cream transition-[visibility,opacity,transform] duration-300 lg:hidden ${
         open
           ? 'visible translate-y-0 opacity-100'
           : 'invisible -translate-y-2 opacity-0 pointer-events-none'
@@ -29,8 +29,8 @@ export function MobileNavigation({ open, onClose }: MobileNavigationProps) {
             onClick={onClose}
             className={({ isActive }) =>
               [
-                'border-b border-forest/10 py-4 text-lg font-medium text-charcoal transition-colors',
-                isActive ? 'text-forest' : 'hover:text-forest',
+                'border-b border-navy/10 py-4 text-lg font-medium text-charcoal transition-colors',
+                isActive ? 'text-navy' : 'hover:text-navy',
               ].join(' ')
             }
             end={link.path === '/'}

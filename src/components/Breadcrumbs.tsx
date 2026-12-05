@@ -24,7 +24,7 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
               {item.path && !isLast ? (
                 <Link
                   to={item.path}
-                  className="transition-colors hover:text-forest"
+                  className="transition-colors hover:text-navy"
                 >
                   {item.label}
                 </Link>

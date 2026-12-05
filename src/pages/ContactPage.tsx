@@ -15,13 +15,13 @@ export function ContactPage() {
   return (
     <>
       <Seo
-        title="Contact Us | Sri Renuka Yellamma Thalli Packers & Movers, Karmanghat, Hyderabad"
-        description="Contact Sri Renuka Yellamma Thalli Packers & Movers in Karmanghat, Hyderabad. Call +91 77994 51430 or request a quote on WhatsApp."
+        title="Contact Us | HomeEase Packers & Movers, Bandlaguda, Hyderabad"
+        description="Contact HomeEase Packers & Movers in Bandlaguda, Hyderabad. Call +91 77994 51430 or request a quote on WhatsApp."
         path="/contact"
         jsonLd={localBusinessJsonLd()}
       />
 
-      <section className="border-b border-forest/10 bg-ivory py-14 lg:py-20">
+      <section className="border-b border-navy/10 bg-cream py-14 lg:py-20">
         <div className="container-site">
           <Breadcrumbs
             items={[
@@ -30,7 +30,7 @@ export function ContactPage() {
             ]}
           />
           <SectionLabel>Contact</SectionLabel>
-          <h1 className="max-w-3xl font-display text-4xl text-forest sm:text-5xl">
+          <h1 className="max-w-3xl font-display text-4xl text-navy sm:text-5xl">
             Let&apos;s Make Your Next Move Easier.
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-charcoal/75">
@@ -40,36 +40,36 @@ export function ContactPage() {
         </div>
       </section>
 
-      <section className="bg-ivory py-16 lg:py-20">
+      <section className="bg-cream py-16 lg:py-20">
         <div className="container-site grid gap-10 lg:grid-cols-12">
           <Reveal className="lg:col-span-5">
-            <div className="rounded-sm border border-forest/10 bg-sage/30 p-8">
-              <h2 className="font-display text-2xl text-forest">
+            <div className="rounded-lg border border-navy/10 bg-sage/35 p-8">
+              <h2 className="font-display text-2xl text-navy">
                 {business.name}
               </h2>
 
               <dl className="mt-8 space-y-6">
                 <div>
-                  <dt className="text-[0.65rem] font-semibold tracking-[0.16em] text-terracotta uppercase">
+                  <dt className="text-[0.65rem] font-semibold tracking-[0.16em] text-amber uppercase">
                     Address
                   </dt>
                   <dd className="mt-2 flex gap-2 text-sm leading-relaxed text-charcoal/80">
                     <MapPin
                       size={16}
-                      className="mt-0.5 shrink-0 text-forest"
+                      className="mt-0.5 shrink-0 text-navy"
                       aria-hidden
                     />
                     {business.address.full}
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-[0.65rem] font-semibold tracking-[0.16em] text-terracotta uppercase">
+                  <dt className="text-[0.65rem] font-semibold tracking-[0.16em] text-amber uppercase">
                     Phone
                   </dt>
                   <dd className="mt-2">
                     <a
                       href={business.phoneTel}
-                      className="inline-flex items-center gap-2 whitespace-nowrap text-forest hover:text-terracotta"
+                      className="inline-flex items-center gap-2 whitespace-nowrap text-navy hover:text-amber"
                     >
                       <Phone size={16} aria-hidden />
                       {business.phoneDisplay}
@@ -85,7 +85,7 @@ export function ContactPage() {
                 </Button>
                 <Button
                   href={buildWhatsAppUrl(
-                    'Hello, I would like to discuss a moving enquiry with Sri Renuka Yellamma Thalli Packers & Movers.',
+                    'Hello, I would like to discuss a moving enquiry with HomeEase Packers & Movers.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -116,7 +116,7 @@ export function ContactPage() {
 
           <Reveal className="lg:col-span-7" delay={80}>
             <MapEmbed className="mb-6" />
-            <div className="overflow-hidden rounded-sm">
+            <div className="overflow-hidden rounded-lg border border-navy/10">
               <img
                 src="/images/hero-moving.jpg"
                 alt="Moving truck and packed belongings ready for relocation in Hyderabad"

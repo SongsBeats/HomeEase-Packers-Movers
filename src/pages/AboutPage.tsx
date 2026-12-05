@@ -11,12 +11,12 @@ export function AboutPage() {
   return (
     <>
       <Seo
-        title="About Us | Sri Renuka Yellamma Thalli Packers & Movers"
-        description="Learn about Sri Renuka Yellamma Thalli Packers & Movers — packing and relocation services based in Karmanghat, Hyderabad."
+        title="About Us | HomeEase Packers & Movers"
+        description="Learn about HomeEase Packers & Movers — packing and relocation services based in Bandlaguda, Hyderabad."
         path="/about"
       />
 
-      <section className="border-b border-forest/10 bg-ivory py-14 lg:py-20">
+      <section className="border-b border-navy/10 bg-cream py-14 lg:py-20">
         <div className="container-site">
           <Breadcrumbs
             items={[
@@ -25,21 +25,21 @@ export function AboutPage() {
             ]}
           />
           <SectionLabel>About the Business</SectionLabel>
-          <h1 className="max-w-3xl font-display text-4xl text-forest sm:text-5xl">
+          <h1 className="max-w-3xl font-display text-4xl text-navy sm:text-5xl">
             Helping Hyderabad Families and Businesses Relocate with Care
           </h1>
         </div>
       </section>
 
-      <section className="bg-ivory py-16 lg:py-24">
+      <section className="bg-cream py-16 lg:py-24">
         <div className="container-site grid gap-12 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-6">
             <p className="text-lg leading-relaxed text-charcoal/80">
-              <strong className="font-medium text-forest">
+              <strong className="font-medium text-navy">
                 {business.name}
               </strong>{' '}
               provides packing and moving support for home and office
-              relocation in Hyderabad. Based in Tapovan Colony, Karmanghat, we
+              relocation in Hyderabad. Based in Bandlaguda, we
               work with customers who need practical help organizing a move —
               from packing belongings to loading, transport, and unloading.
             </p>
@@ -56,7 +56,7 @@ export function AboutPage() {
           </Reveal>
 
           <Reveal className="lg:col-span-6" delay={80}>
-            <div className="overflow-hidden rounded-sm">
+            <div className="overflow-hidden rounded-lg border border-navy/10">
               <img
                 src="/images/brand-story.jpg"
                 alt="Careful packing and protection of household furniture during relocation"
@@ -75,7 +75,7 @@ export function AboutPage() {
           {[
             {
               title: 'Based Locally',
-              text: 'Operating from Karmanghat and serving customers across Hyderabad and nearby areas.',
+              text: 'Operating from Bandlaguda and serving customers across Hyderabad and nearby areas.',
             },
             {
               title: 'Practical Support',
@@ -87,8 +87,8 @@ export function AboutPage() {
             },
           ].map((item, index) => (
             <Reveal key={item.title} delay={index * 60}>
-              <article className="border-t border-forest/20 pt-6">
-                <h2 className="font-display text-xl text-forest">{item.title}</h2>
+              <article className="border-t border-navy/20 pt-6">
+                <h2 className="font-display text-xl text-navy">{item.title}</h2>
                 <p className="mt-3 text-sm leading-relaxed text-charcoal/75">
                   {item.text}
                 </p>
@@ -98,17 +98,17 @@ export function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-forest py-16 text-ivory lg:py-20">
+      <section className="bg-navy py-16 text-cream lg:py-20">
         <div className="container-site max-w-3xl">
           <h2 className="font-display text-3xl sm:text-4xl">
             Ready to start the conversation?
           </h2>
-          <p className="mt-4 text-ivory/75">
+          <p className="mt-4 text-cream/75">
             Share your move details and we will discuss the services that may
             suit your relocation.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Button href={business.phoneTel} variant="accent">
+            <Button href={business.phoneTel} variant="callGradient">
               Call {business.phoneDisplay}
             </Button>
             <Button

@@ -7,8 +7,8 @@ type BusinessHoursProps = {
 };
 
 export function BusinessHours({ className = '', tone = 'light' }: BusinessHoursProps) {
-  const muted = tone === 'dark' ? 'text-ivory/75' : 'text-charcoal/80';
-  const strong = tone === 'dark' ? 'text-ivory' : 'text-forest';
+  const muted = tone === 'dark' ? 'text-cream/75' : 'text-charcoal/80';
+  const strong = tone === 'dark' ? 'text-cream' : 'text-navy';
   return (
     <div className={className}>
       <p className={`flex items-center gap-2 text-sm font-medium ${strong}`}>

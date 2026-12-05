@@ -21,10 +21,10 @@ export function Layout() {
   }, [location.pathname, location.hash]);
 
   return (
-    <div className="flex min-h-dvh flex-col bg-ivory text-charcoal">
+    <div className="flex min-h-dvh flex-col bg-cream text-charcoal">
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-[100] focus:rounded-sm focus:bg-forest focus:px-4 focus:py-2 focus:text-sm focus:text-ivory"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-[100] focus:rounded-sm focus:bg-navy focus:px-4 focus:py-2 focus:text-sm focus:text-cream"
       >
         Skip to content
       </a>

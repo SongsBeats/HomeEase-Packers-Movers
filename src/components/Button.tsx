@@ -41,24 +41,24 @@ type ButtonProps = ButtonAsButton | ButtonAsLink | ButtonAsAnchor;
 
 const variantClasses: Record<Variant, string> = {
   primary:
-    'bg-forest text-ivory hover:bg-forest-deep focus-visible:ring-forest',
+    'bg-navy text-cream hover:bg-navy-deep focus-visible:ring-navy',
   accent:
-    'bg-terracotta text-white hover:bg-terracotta-deep focus-visible:ring-terracotta',
+    'bg-amber text-white hover:bg-amber-deep focus-visible:ring-amber',
   outline:
-    'border border-forest/30 bg-transparent text-forest hover:border-forest hover:bg-forest/5 focus-visible:ring-forest',
+    'border border-navy/30 bg-transparent text-navy hover:border-navy hover:bg-navy/5 focus-visible:ring-navy',
   outlineLight:
-    'border border-ivory/40 bg-transparent text-ivory hover:border-ivory hover:bg-ivory/10 focus-visible:ring-ivory',
+    'border border-cream/40 bg-transparent text-cream hover:border-cream hover:bg-cream/10 focus-visible:ring-cream',
   ghost:
-    'bg-transparent text-charcoal hover:text-forest focus-visible:ring-forest',
+    'bg-transparent text-charcoal hover:text-navy focus-visible:ring-navy',
   whatsapp:
     'bg-whatsapp text-white hover:bg-whatsapp-deep focus-visible:ring-whatsapp',
-  callGradient: 'btn-call-gradient focus-visible:ring-terracotta',
+  callGradient: 'btn-call-gradient focus-visible:ring-amber',
 };
 
 const sizeClasses = {
-  sm: 'px-4 py-2 text-xs tracking-[0.12em]',
-  md: 'px-6 py-3 text-xs tracking-[0.14em]',
-  lg: 'px-8 py-3.5 text-sm tracking-[0.14em]',
+  sm: 'px-3.5 py-2 text-xs tracking-[0.11em]',
+  md: 'px-5 py-3 text-xs tracking-[0.12em]',
+  lg: 'px-7 py-3.5 text-sm tracking-[0.13em]',
 };
 
 export function Button(props: ButtonProps) {
@@ -68,10 +68,10 @@ export function Button(props: ButtonProps) {
   const { children } = props;
 
   const classes = [
-    'inline-flex items-center justify-center gap-2 font-medium whitespace-nowrap uppercase transition-colors duration-200',
-    'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-ivory',
+    'inline-flex items-center justify-center gap-2 font-semibold whitespace-nowrap uppercase transition-colors duration-200',
+    'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-cream',
     'disabled:pointer-events-none disabled:opacity-50',
-    'rounded-sm',
+    'rounded-md',
     variantClasses[variant],
     sizeClasses[size],
     className,

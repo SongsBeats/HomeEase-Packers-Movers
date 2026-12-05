@@ -7,12 +7,12 @@ export function PrivacyPage() {
   return (
     <>
       <Seo
-        title="Privacy Policy | Sri Renuka Yellamma Thalli Packers & Movers"
-        description="Privacy policy for the Sri Renuka Yellamma Thalli Packers & Movers website. How enquiry information is handled via WhatsApp."
+        title="Privacy Policy | HomeEase Packers & Movers"
+        description="Privacy policy for the HomeEase Packers & Movers website. How enquiry information is handled via WhatsApp."
         path="/privacy"
       />
 
-      <section className="border-b border-forest/10 bg-ivory py-14 lg:py-20">
+      <section className="border-b border-navy/10 bg-cream py-14 lg:py-20">
         <div className="container-site">
           <Breadcrumbs
             items={[
@@ -21,7 +21,7 @@ export function PrivacyPage() {
             ]}
           />
           <SectionLabel>Legal</SectionLabel>
-          <h1 className="font-display text-4xl text-forest sm:text-5xl">
+          <h1 className="font-display text-4xl text-navy sm:text-5xl">
             Privacy Policy
           </h1>
           <p className="mt-4 text-sm text-charcoal/60">
@@ -34,10 +34,10 @@ export function PrivacyPage() {
         </div>
       </section>
 
-      <section className="bg-ivory py-16 lg:py-20">
+      <section className="bg-cream py-16 lg:py-20">
         <div className="container-site prose-site max-w-3xl space-y-10">
           <div>
-            <h2 className="font-display text-2xl text-forest">Overview</h2>
+            <h2 className="font-display text-2xl text-navy">Overview</h2>
             <p className="mt-3 text-base leading-relaxed text-charcoal/75">
               This website is operated by {business.name}, based at{' '}
               {business.address.full} This policy explains how information
@@ -46,7 +46,7 @@ export function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-display text-2xl text-forest">
+            <h2 className="font-display text-2xl text-navy">
               Quote and enquiry forms
             </h2>
             <p className="mt-3 text-base leading-relaxed text-charcoal/75">
@@ -64,7 +64,7 @@ export function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-display text-2xl text-forest">
+            <h2 className="font-display text-2xl text-navy">
               Information you may share
             </h2>
             <p className="mt-3 text-base leading-relaxed text-charcoal/75">
@@ -76,7 +76,7 @@ export function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-display text-2xl text-forest">
+            <h2 className="font-display text-2xl text-navy">
               Phone and WhatsApp contact
             </h2>
             <p className="mt-3 text-base leading-relaxed text-charcoal/75">
@@ -88,7 +88,7 @@ export function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-display text-2xl text-forest">
+            <h2 className="font-display text-2xl text-navy">
               Cookies and analytics
             </h2>
             <p className="mt-3 text-base leading-relaxed text-charcoal/75">
@@ -100,7 +100,7 @@ export function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-display text-2xl text-forest">External links</h2>
+            <h2 className="font-display text-2xl text-navy">External links</h2>
             <p className="mt-3 text-base leading-relaxed text-charcoal/75">
               Links to WhatsApp, Google Maps directions, or other external
               services are governed by those providers&apos; own privacy
@@ -109,12 +109,12 @@ export function PrivacyPage() {
           </div>
 
           <div>
-            <h2 className="font-display text-2xl text-forest">Contact</h2>
+            <h2 className="font-display text-2xl text-navy">Contact</h2>
             <p className="mt-3 text-base leading-relaxed text-charcoal/75">
               For privacy-related questions, contact {business.name} at{' '}
               <a
                 href={business.phoneTel}
-                className="text-forest underline underline-offset-2"
+                className="text-navy underline underline-offset-2"
               >
                 <span className="whitespace-nowrap">{business.phoneDisplay}</span>
               </a>{' '}

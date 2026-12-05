@@ -11,12 +11,12 @@ export function ServiceAreasPage() {
   return (
     <>
       <Seo
-        title="Service Areas | Sri Renuka Yellamma Thalli Packers & Movers, Hyderabad"
-        description="Packers and movers serving Karmanghat, LB Nagar, Dilsukhnagar, Vanasthalipuram, and surrounding areas of Hyderabad. Check service availability."
+        title="Service Areas | HomeEase Packers & Movers, Hyderabad"
+        description="Packers and movers serving Bandlaguda, Chandrayangutta, Falaknuma, Attapur, Rajendranagar, and surrounding areas of Hyderabad. Check service availability."
         path="/service-areas"
       />
 
-      <section className="border-b border-forest/10 bg-ivory py-14 lg:py-20">
+      <section className="border-b border-navy/10 bg-cream py-14 lg:py-20">
         <div className="container-site">
           <Breadcrumbs
             items={[
@@ -25,34 +25,34 @@ export function ServiceAreasPage() {
             ]}
           />
           <SectionLabel>Where We Operate</SectionLabel>
-          <h1 className="max-w-3xl font-display text-4xl text-forest sm:text-5xl">
+          <h1 className="max-w-3xl font-display text-4xl text-navy sm:text-5xl">
             Packers and Movers Across Hyderabad
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-charcoal/75">
-            Based in Karmanghat, we support local relocation within Hyderabad
+            Based in Bandlaguda, we support local relocation within Hyderabad
             and nearby neighbourhoods. Coverage can vary by route and schedule —
             please confirm availability for your specific locations.
           </p>
         </div>
       </section>
 
-      <section className="bg-ivory py-16 lg:py-24">
+      <section className="bg-cream py-16 lg:py-24">
         <div className="container-site">
           <Reveal>
-            <h2 className="font-display text-2xl text-forest sm:text-3xl">
+            <h2 className="font-display text-2xl text-navy sm:text-3xl">
               Neighbourhoods We Commonly Serve
             </h2>
             <p className="mt-3 max-w-2xl text-charcoal/70">
-              These areas are near our base in Tapovan Colony, Karmanghat.
+              These areas are near our base in Bandlaguda.
               Contact us to check if we can support your exact route.
             </p>
           </Reveal>
 
-          <ul className="mt-10 grid grid-cols-1 gap-px overflow-hidden rounded-sm border border-forest/10 bg-forest/10 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-10 grid grid-cols-1 gap-px overflow-hidden rounded-lg border border-navy/10 bg-navy/10 sm:grid-cols-2 lg:grid-cols-3">
             {serviceAreas.map((area, index) => (
               <Reveal key={area} delay={(index % 6) * 40}>
-                <li className="flex items-center justify-between bg-ivory px-5 py-5">
-                  <span className="font-medium text-forest">{area}</span>
+                <li className="flex items-center justify-between bg-cream px-5 py-5">
+                  <span className="font-medium text-navy">{area}</span>
                   <span className="text-[0.65rem] tracking-[0.14em] text-charcoal/40 uppercase">
                     Hyderabad
                   </span>
@@ -61,9 +61,9 @@ export function ServiceAreasPage() {
             ))}
           </ul>
 
-          <div className="mt-12 grid gap-8 rounded-sm bg-sage/45 p-8 lg:grid-cols-2 lg:p-10">
+          <div className="mt-12 grid gap-8 rounded-lg bg-sage/45 p-8 lg:grid-cols-2 lg:p-10">
             <div>
-              <h2 className="font-display text-2xl text-forest">
+              <h2 className="font-display text-2xl text-navy">
                 Check Service Availability
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-charcoal/75">
@@ -89,8 +89,8 @@ export function ServiceAreasPage() {
             </div>
           </div>
 
-          <div className="mt-12 border-t border-forest/10 pt-10">
-            <h2 className="font-display text-xl text-forest">Our Address</h2>
+          <div className="mt-12 border-t border-navy/10 pt-10">
+            <h2 className="font-display text-xl text-navy">Our Address</h2>
             <p className="mt-3 max-w-lg text-charcoal/75">
               {business.address.full}
             </p>
@@ -98,7 +98,7 @@ export function ServiceAreasPage() {
               href={business.directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-block text-xs font-semibold tracking-[0.14em] text-forest uppercase underline-offset-4 hover:underline"
+              className="mt-4 inline-block text-xs font-semibold tracking-[0.14em] text-navy uppercase underline-offset-4 hover:underline"
             >
               Get Directions
             </a>

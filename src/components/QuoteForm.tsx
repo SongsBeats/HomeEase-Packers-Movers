@@ -59,21 +59,21 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
   };
 
   const fieldClass =
-    'mt-2 w-full rounded-sm border border-ivory/25 bg-forest-deep/40 px-4 py-3 text-sm text-ivory placeholder:text-ivory/40 outline-none transition-colors focus:border-terracotta focus:ring-1 focus:ring-terracotta';
-  const labelClass = 'block text-xs font-medium tracking-[0.08em] text-ivory/80';
-  const errorClass = 'mt-1.5 text-xs text-[#F2C4B4]';
+    'mt-2 w-full min-w-0 max-w-full rounded-md border border-cream/25 bg-navy-deep/40 px-3.5 py-3 text-sm text-cream placeholder:text-cream/40 outline-none transition-colors focus:border-gold focus:ring-1 focus:ring-gold sm:px-4';
+  const labelClass = 'block text-xs font-medium tracking-[0.08em] text-cream/80';
+  const errorClass = 'mt-1.5 text-xs text-[#F5C6C6]';
 
   const form = (
     <form
       onSubmit={onSubmit}
       noValidate
-      className="rounded-sm bg-forest p-6 text-ivory sm:p-8 lg:p-10"
+      className="min-w-0 rounded-lg bg-navy p-4 text-cream shadow-[0_24px_50px_-28px_rgba(15,30,51,0.5)] sm:p-8 lg:p-10"
       aria-labelledby="quote-heading"
     >
       <div className="grid gap-5 sm:grid-cols-2">
-        <div className="sm:col-span-1">
+        <div className="min-w-0 sm:col-span-1">
           <label htmlFor="quote-fullName" className={labelClass}>
-            Full Name <span className="text-terracotta">*</span>
+            Full Name <span className="text-gold">*</span>
           </label>
           <input
             id="quote-fullName"
@@ -92,9 +92,9 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
           )}
         </div>
 
-        <div>
+        <div className="min-w-0">
           <label htmlFor="quote-phone" className={labelClass}>
-            Phone Number <span className="text-terracotta">*</span>
+            Phone Number <span className="text-gold">*</span>
           </label>
           <input
             id="quote-phone"
@@ -116,9 +116,9 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
           )}
         </div>
 
-        <div>
+        <div className="min-w-0">
           <label htmlFor="quote-movingFrom" className={labelClass}>
-            Moving From <span className="text-terracotta">*</span>
+            Moving From <span className="text-gold">*</span>
           </label>
           <input
             id="quote-movingFrom"
@@ -137,9 +137,9 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
           )}
         </div>
 
-        <div>
+        <div className="min-w-0">
           <label htmlFor="quote-movingTo" className={labelClass}>
-            Moving To <span className="text-terracotta">*</span>
+            Moving To <span className="text-gold">*</span>
           </label>
           <input
             id="quote-movingTo"
@@ -158,9 +158,9 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
           )}
         </div>
 
-        <div>
+        <div className="min-w-0">
           <label htmlFor="quote-preferredDate" className={labelClass}>
-            Preferred Moving Date <span className="text-terracotta">*</span>
+            Preferred Moving Date <span className="text-gold">*</span>
           </label>
           <input
             id="quote-preferredDate"
@@ -183,7 +183,7 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
 
         <fieldset className="min-w-0">
           <legend className={labelClass}>
-            Moving Type <span className="text-terracotta">*</span>
+            Moving Type <span className="text-gold">*</span>
           </legend>
           <div className="mt-2 flex gap-3">
             {(['Home', 'Office'] as const).map((type) => {
@@ -191,10 +191,10 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
               return (
                 <label
                   key={type}
-                  className={`flex flex-1 cursor-pointer items-center justify-center rounded-sm border px-3 py-3 text-sm transition-colors ${
+                  className={`flex flex-1 cursor-pointer items-center justify-center rounded-md border px-3 py-3 text-sm transition-colors ${
                     selected
-                      ? 'border-terracotta bg-terracotta/20 text-ivory'
-                      : 'border-ivory/25 text-ivory/80 hover:border-ivory/50'
+                      ? 'border-gold bg-gold/20 text-cream'
+                      : 'border-cream/25 text-cream/80 hover:border-cream/50'
                   }`}
                 >
                   <input
@@ -217,10 +217,10 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
           )}
         </fieldset>
 
-        <div>
+        <div className="min-w-0">
           <label htmlFor="quote-rooms" className={labelClass}>
             Approximate Number of Rooms{' '}
-            <span className="text-ivory/45">(optional)</span>
+            <span className="text-cream/45">(optional)</span>
           </label>
           <input
             id="quote-rooms"
@@ -232,10 +232,10 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
           />
         </div>
 
-        <div className="sm:col-span-2">
+        <div className="min-w-0 sm:col-span-2">
           <label htmlFor="quote-additional" className={labelClass}>
             Additional Requirements{' '}
-            <span className="text-ivory/45">(optional)</span>
+            <span className="text-cream/45">(optional)</span>
           </label>
           <textarea
             id="quote-additional"
@@ -249,7 +249,7 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
         </div>
       </div>
 
-      <p className="mt-6 text-xs leading-relaxed text-ivory/55">
+      <p className="mt-6 text-xs leading-relaxed text-cream/55">
         Your details will be included in a WhatsApp message so you can continue
         the conversation with our team. Nothing is stored on this website.
       </p>
@@ -268,13 +268,13 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
   }
 
   return (
-    <section className="bg-ivory py-20 lg:py-28" id="quote">
+    <section className="bg-cream py-20 lg:py-28" id="quote">
       <div className="container-site grid gap-10 lg:grid-cols-12 lg:gap-14">
         <Reveal className="lg:col-span-5">
           <SectionLabel>Request a Quote</SectionLabel>
           <h2
             id="quote-heading"
-            className="font-display text-3xl text-forest sm:text-4xl lg:text-[2.75rem]"
+            className="font-display text-3xl text-navy sm:text-4xl lg:text-[2.75rem]"
           >
             Tell Us About Your Move.
           </h2>
@@ -282,7 +282,7 @@ export function QuoteForm({ embedded = false }: QuoteFormProps) {
             Share a few details so you can discuss your relocation requirements
             with our team.
           </p>
-          <div className="mt-8 hidden overflow-hidden rounded-sm lg:block">
+          <div className="mt-8 hidden overflow-hidden rounded-lg border border-navy/10 lg:block">
             <img
               src="/images/packing-boxes.jpg"
               alt="Neatly packed cardboard boxes ready for a household move"

@@ -11,7 +11,7 @@ export function BrandMark({ className = '', onClick }: BrandMarkProps) {
     <Link
       to="/"
       onClick={onClick}
-      className={`group flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest focus-visible:ring-offset-2 sm:gap-3 ${className}`}
+      className={`group flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 sm:gap-3 ${className}`}
       aria-label={`${business.name} — Home`}
     >
       <img
@@ -19,14 +19,14 @@ export function BrandMark({ className = '', onClick }: BrandMarkProps) {
         alt=""
         width={44}
         height={44}
-        className="h-10 w-10 shrink-0 rounded-[0.35rem] shadow-[0_1px_0_rgba(25,61,50,0.12)] sm:h-11 sm:w-11"
+        className="h-10 w-10 shrink-0 rounded-[0.55rem] shadow-[0_1px_0_rgba(18,40,75,0.12)] sm:h-11 sm:w-11"
         decoding="async"
       />
       <span className="min-w-0">
-        <span className="block font-display text-[0.92rem] leading-tight text-forest transition-colors group-hover:text-forest-deep sm:text-[1.08rem]">
+        <span className="block font-display text-[0.92rem] leading-tight text-navy transition-colors group-hover:text-navy-deep sm:text-[1.08rem]">
           {business.shortName}
         </span>
-        <span className="mt-0.5 block text-[0.56rem] font-semibold tracking-[0.16em] text-terracotta uppercase sm:text-[0.62rem] sm:tracking-[0.2em]">
+        <span className="mt-0.5 block text-[0.56rem] font-semibold tracking-[0.16em] text-amber uppercase sm:text-[0.62rem] sm:tracking-[0.2em]">
           {business.tagline}
         </span>
       </span>

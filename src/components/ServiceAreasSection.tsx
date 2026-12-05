@@ -14,18 +14,18 @@ export function ServiceAreasSection({
 }: ServiceAreasSectionProps) {
   return (
     <section
-      className={compact ? 'bg-ivory py-16' : 'bg-sage/35 py-20 lg:py-28'}
+      className={compact ? 'bg-cream py-16' : 'bg-sage/35 py-20 lg:py-28'}
       id="service-areas"
     >
       <div className="container-site">
         <div className="grid items-end gap-10 lg:grid-cols-12">
           <Reveal className="lg:col-span-6">
             <SectionLabel>Where We Operate</SectionLabel>
-            <h2 className="font-display text-3xl text-forest sm:text-4xl lg:text-[2.75rem]">
+            <h2 className="font-display text-3xl text-navy sm:text-4xl lg:text-[2.75rem]">
               Moving Across Hyderabad.
             </h2>
             <p className="mt-4 max-w-lg text-base leading-relaxed text-charcoal/75">
-              Planning a move around Karmanghat? Contact us to discuss your
+              Planning a move around Bandlaguda? Contact us to discuss your
               relocation requirements and check service availability in your
               area.
             </p>
@@ -47,13 +47,16 @@ export function ServiceAreasSection({
         </div>
 
         <Reveal>
-          <ul className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-sm border border-forest/10 bg-forest/10 sm:grid-cols-3 lg:grid-cols-5">
-            {serviceAreas.map((area) => (
+          <ul className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-navy/10 bg-navy/10 sm:grid-cols-3 lg:grid-cols-5">
+            {serviceAreas.map((area, index) => (
               <li
                 key={area}
-                className="bg-ivory px-4 py-5 text-center text-sm font-medium text-forest"
+                className="flex items-center justify-center gap-2 bg-cream px-4 py-5 text-center text-sm font-medium text-navy transition-colors hover:bg-white"
               >
-                {area}
+                {index === 0 && (
+                  <span className="h-2 w-2 rounded-full bg-amber" aria-hidden />
+                )}
+                <span>{area}</span>
               </li>
             ))}
           </ul>

@@ -34,22 +34,22 @@ export function Header() {
     <header
       className={`sticky top-0 z-50 border-b transition-[background-color,box-shadow,border-color] duration-300 ${
         scrolled
-          ? 'border-forest/10 bg-ivory/95 shadow-[0_1px_0_rgba(25,61,50,0.06)] backdrop-blur-md'
-          : 'border-transparent bg-ivory'
+          ? 'border-navy/10 bg-cream/95 shadow-[0_1px_0_rgba(18,40,75,0.06)] backdrop-blur-md'
+          : 'border-transparent bg-cream'
       }`}
     >
       <div className="container-site flex h-[4.25rem] items-center justify-between gap-4 lg:h-[4.75rem]">
         <BrandMark />
 
-        <nav className="hidden items-center gap-4 xl:gap-7 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-7" aria-label="Primary">
           {navLinks.map((link) => (
             <NavLink
               key={link.path}
               to={link.path}
               className={({ isActive }) =>
                 [
-                  'nav-link text-[0.8rem] font-medium tracking-[0.04em] text-charcoal/80 transition-colors hover:text-forest',
-                  isActive ? 'is-active text-forest' : '',
+                  'nav-link text-[0.8rem] font-medium whitespace-nowrap tracking-[0.04em] text-charcoal/80 transition-colors hover:text-navy',
+                  isActive ? 'is-active text-navy' : '',
                 ].join(' ')
               }
               end={link.path === '/'}
@@ -59,14 +59,14 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2.5 sm:gap-3">
           <div className="hidden sm:block">
             <Button href={business.phoneTel} variant="callGradient" size="sm">
               <Phone size={14} aria-hidden />
               Call Now
             </Button>
           </div>
-          <div className="hidden xl:block">
+          <div className="hidden lg:block">
             <Button to="/contact#quote" size="sm">
               Get a Quote
             </Button>
@@ -74,7 +74,7 @@ export function Header() {
 
           <button
             type="button"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-sm text-forest transition-colors hover:bg-sage/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-sm text-navy transition-colors hover:bg-sage/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy lg:hidden"
             aria-expanded={menuOpen}
             aria-controls="mobile-navigation"
             aria-label={menuOpen ? 'Close menu' : 'Open menu'}

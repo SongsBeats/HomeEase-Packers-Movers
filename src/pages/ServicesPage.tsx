@@ -12,12 +12,12 @@ export function ServicesPage() {
   return (
     <>
       <Seo
-        title="Packing and Moving Services in Hyderabad | Sri Renuka Yellamma Thalli Packers & Movers"
-        description="Home shifting, office relocation, packing, loading, and local moving services from Sri Renuka Yellamma Thalli Packers & Movers in Karmanghat, Hyderabad."
+        title="Packing and Moving Services in Hyderabad | HomeEase Packers & Movers"
+        description="Home shifting, office relocation, packing, loading, and local moving services from HomeEase Packers & Movers in Bandlaguda, Hyderabad."
         path="/services"
       />
 
-      <section className="border-b border-forest/10 bg-ivory py-14 lg:py-20">
+      <section className="border-b border-navy/10 bg-cream py-14 lg:py-20">
         <div className="container-site">
           <Breadcrumbs
             items={[
@@ -26,7 +26,7 @@ export function ServicesPage() {
             ]}
           />
           <SectionLabel>Our Services</SectionLabel>
-          <h1 className="max-w-3xl font-display text-4xl text-forest sm:text-5xl">
+          <h1 className="max-w-3xl font-display text-4xl text-navy sm:text-5xl">
             Packing and Moving Services in Hyderabad
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-charcoal/75">
@@ -37,7 +37,7 @@ export function ServicesPage() {
         </div>
       </section>
 
-      <section className="bg-ivory py-16 lg:py-24">
+      <section className="bg-cream py-16 lg:py-24">
         <div className="container-site space-y-16">
           {services.map((service, index) => {
             const reverse = index % 2 === 1;
@@ -51,7 +51,7 @@ export function ServicesPage() {
                 >
                   {service.image ? (
                     <div
-                      className={`overflow-hidden rounded-sm lg:col-span-5 ${
+                      className={`overflow-hidden rounded-lg border border-navy/10 lg:col-span-5 ${
                         reverse ? 'lg:order-2' : ''
                       }`}
                     >
@@ -66,11 +66,11 @@ export function ServicesPage() {
                     </div>
                   ) : (
                     <div
-                      className={`flex aspect-[4/3] items-end rounded-sm bg-sage/50 p-8 lg:col-span-5 ${
+                      className={`flex aspect-[4/3] items-end rounded-lg border border-navy/10 bg-sage/50 p-8 lg:col-span-5 ${
                         reverse ? 'lg:order-2' : ''
                       }`}
                     >
-                      <p className="font-display text-6xl text-forest/25">
+                      <p className="font-display text-6xl text-navy/25">
                         {service.number}
                       </p>
                     </div>
@@ -79,10 +79,10 @@ export function ServicesPage() {
                   <div
                     className={`lg:col-span-7 ${reverse ? 'lg:order-1' : ''}`}
                   >
-                    <p className="text-[0.7rem] tracking-[0.18em] text-terracotta uppercase">
+                    <p className="text-[0.7rem] tracking-[0.18em] text-amber uppercase">
                       Service {service.number}
                     </p>
-                    <h2 className="mt-3 font-display text-3xl text-forest">
+                    <h2 className="mt-3 font-display text-3xl text-navy">
                       {service.title}
                     </h2>
                     <p className="mt-4 max-w-xl text-base leading-relaxed text-charcoal/75">
@@ -92,7 +92,7 @@ export function ServicesPage() {
                       href={buildWhatsAppUrl(service.whatsappMessage)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold tracking-[0.14em] text-forest uppercase underline-offset-4 hover:underline"
+                      className="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold tracking-[0.14em] text-navy uppercase underline-offset-4 hover:underline"
                     >
                       Discuss Your Move
                       <ArrowUpRight size={14} aria-hidden />
@@ -105,18 +105,18 @@ export function ServicesPage() {
         </div>
       </section>
 
-      <section className="bg-forest py-16 text-ivory">
+      <section className="bg-navy py-16 text-cream">
         <div className="container-site flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
           <div>
             <h2 className="font-display text-3xl">
               Not sure which service you need?
             </h2>
-            <p className="mt-2 max-w-lg text-ivory/75">
+            <p className="mt-2 max-w-lg text-cream/75">
               Share your move details and we can help you understand the right
               support for your relocation.
             </p>
           </div>
-          <Button href={business.phoneTel} variant="accent">
+          <Button href={business.phoneTel} variant="callGradient">
             Call {business.phoneDisplay}
           </Button>
         </div>

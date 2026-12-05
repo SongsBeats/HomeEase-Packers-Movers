@@ -1,15 +1,15 @@
 type SectionLabelProps = {
   children: string;
-  tone?: 'dark' | 'light' | 'ivory';
+  tone?: 'dark' | 'light' | 'cream';
 };
 
 export function SectionLabel({ children, tone = 'dark' }: SectionLabelProps) {
   const color =
     tone === 'light'
-      ? 'text-ivory/70'
-      : tone === 'ivory'
-        ? 'text-forest/70'
-        : 'text-terracotta';
+      ? 'text-cream/70'
+      : tone === 'cream'
+        ? 'text-navy/70'
+        : 'text-amber';
 
   return (
     <p

@@ -9,7 +9,7 @@ type Options = {
 export function useInView<T extends HTMLElement = HTMLDivElement>(
   options: Options = {},
 ) {
-  const { threshold = 0.15, rootMargin = '0px 0px -40px 0px', once = true } =
+  const { threshold = 0.01, rootMargin = '0px 0px 80px 0px', once = true } =
     options;
   const ref = useRef<T | null>(null);
   const [isInView, setIsInView] = useState(false);
@@ -22,6 +22,12 @@ export function useInView<T extends HTMLElement = HTMLDivElement>(
     if (mediaQuery.matches) {
       setIsInView(true);
       return;
+    }
+
+    const rect = node.getBoundingClientRect();
+    if (rect.top <= window.innerHeight + 80 && rect.bottom >= 0) {
+      setIsInView(true);
+      if (once) return;
     }
 
     const observer = new IntersectionObserver(
