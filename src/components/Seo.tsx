@@ -103,14 +103,15 @@ export function localBusinessJsonLd() {
       streetAddress: business.address.line1,
       addressLocality: business.city,
       addressRegion: business.state,
-      postalCode: business.postalCode,
       addressCountry: business.country,
     },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: geo.latitude,
-      longitude: geo.longitude,
-    },
+    ...(geo.confirmed ? {
+      geo: {
+        '@type': 'GeoCoordinates',
+        latitude: geo.latitude,
+        longitude: geo.longitude,
+      },
+    } : {}),
     openingHoursSpecification: businessHours.schema.map((h) => ({
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: [...h.dayOfWeek],

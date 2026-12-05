@@ -1,6 +1,6 @@
 export const business = {
-  name: 'Sri Renuka Yellamma Thalli Packers & Movers',
-  shortName: 'Sri Renuka Yellamma Thalli',
+  name: 'HomeEase Packers & Movers',
+  shortName: 'HomeEase',
   tagline: 'Packers & Movers',
   phoneDisplay: '+91 77994 51430',
   phoneTel: 'tel:+917799451430',
@@ -8,46 +8,43 @@ export const business = {
   whatsappUrl: 'https://wa.me/917799451430',
   email: null as string | null,
   address: {
-    line1: 'Plot No. 8-8-491, Tapovan Colony',
-    line2: 'Karmanghat, Hyderabad, Telangana – 500079',
+    line1: 'H.NO 12-1-526/3, Bandlaguda',
+    line2: 'Hyderabad, Telangana',
     country: 'India',
-    full: 'Plot No. 8-8-491, Tapovan Colony, Karmanghat, Hyderabad, Telangana – 500079, India.',
+    full: 'H.NO 12-1-526/3, Bandlaguda, Hyderabad, Telangana, India.',
   },
   city: 'Hyderabad',
-  locality: 'Karmanghat',
+  locality: 'Bandlaguda',
   state: 'Telangana',
-  postalCode: '500079',
   country: 'IN',
   description:
-    'Packing and moving services for home and office relocation in Hyderabad, based in Karmanghat.',
-  // Embeddable Google Map (no API key needed). Replace with the Google Business
-  // Profile / Maps share link once the listing is live, if preferred.
+    'Packing and moving services for home and office relocation in Hyderabad, based in Bandlaguda.',
+  // Replace with the Google Business Profile share link once the listing is live.
   mapEmbedUrl:
-    'https://www.google.com/maps?q=Plot+No.+8-8-491,+Tapovan+Colony,+Karmanghat,+Hyderabad,+Telangana+500079&output=embed',
+    'https://www.google.com/maps?q=H.NO+12-1-526/3,+Bandlaguda,+Hyderabad,+Telangana&output=embed',
   directionsUrl:
-    'https://www.google.com/maps/search/?api=1&query=Plot+No.+8-8-491,+Tapovan+Colony,+Karmanghat,+Hyderabad,+Telangana+500079',
+    'https://www.google.com/maps/search/?api=1&query=H.NO+12-1-526/3,+Bandlaguda,+Hyderabad,+Telangana',
 } as const;
 
 export const navLinks = [
   { label: 'Home', path: '/' },
   { label: 'Services', path: '/services' },
   { label: 'About', path: '/about' },
-  { label: 'Gallery', path: '/gallery' },
   { label: 'Service Areas', path: '/service-areas' },
   { label: 'Contact', path: '/contact' },
 ] as const;
 
 export const serviceAreas = [
-  'Karmanghat',
-  'LB Nagar',
-  'Bairamalguda',
-  'Vanasthalipuram',
-  'Saroornagar',
-  'Dilsukhnagar',
-  'Kothapet',
-  'Champapet',
-  'Meerpet',
-  'BN Reddy Nagar',
+  'Bandlaguda',
+  'Chandrayangutta',
+  'Falaknuma',
+  'Barkas',
+  'Santoshnagar',
+  'Charminar',
+  'Malakpet',
+  'Attapur',
+  'Rajendranagar',
+  'Mehdipatnam',
 ] as const;
 
 export type ServiceItem = {
@@ -68,7 +65,7 @@ export const services: ServiceItem[] = [
     description:
       'Help with planning the movement of household belongings, furniture, and appliances to your next home.',
     whatsappMessage:
-      'Hello, I would like to discuss a home shifting enquiry with Sri Renuka Yellamma Thalli Packers & Movers.',
+      'Hello, I would like to discuss a home shifting enquiry with HomeEase Packers & Movers.',
     image: '/images/home-shifting.jpg',
     featured: true,
   },
@@ -79,7 +76,7 @@ export const services: ServiceItem[] = [
     description:
       'Moving support for office furniture, equipment, and business belongings within Hyderabad.',
     whatsappMessage:
-      'Hello, I would like to discuss an office relocation enquiry with Sri Renuka Yellamma Thalli Packers & Movers.',
+      'Hello, I would like to discuss an office relocation enquiry with HomeEase Packers & Movers.',
     image: '/images/office-relocation.jpg',
     featured: true,
   },
@@ -88,7 +85,7 @@ export const services: ServiceItem[] = [
     number: '03',
     title: 'Local Moving',
     description:
-      'Relocation services within Hyderabad and nearby areas served from Karmanghat.',
+      'Relocation services within Hyderabad and nearby areas served from Bandlaguda.',
     whatsappMessage:
       'Hello, I would like to discuss a local moving enquiry within Hyderabad.',
   },
@@ -205,72 +202,19 @@ export const businessHours = {
 } as const;
 
 /**
- * TODO(owner): approximate centre of Karmanghat locality (public data), NOT the
- * exact plot. Replace with the exact latitude/longitude of the shop from Google Maps.
+ * TODO(owner): exact latitude/longitude of the office from Google Maps. Until
+ * `confirmed` is true, geo is left out of the structured data.
  */
 export const geo = {
   confirmed: false,
-  latitude: 17.34111,
-  longitude: 78.53167,
+  latitude: 0,
+  longitude: 0,
 } as const;
 
 /** Live website URL (no trailing slash). Used for canonical, og:url, schema and sitemap. */
 export const siteUrl =
-  'https://sri-renuka-yellamma-thalli-packers.vercel.app';
+  'https://homeease-packers-movers.vercel.app';
 
 /** Pre-filled WhatsApp opening message used by the floating button and Call/WhatsApp buttons. */
 export const whatsappDefaultMessage =
-  'Hello, I would like to enquire about packing and moving services with Sri Renuka Yellamma Thalli Packers & Movers.';
-
-export type GalleryImage = {
-  id: string;
-  src: string;
-  width: number;
-  height: number;
-  alt: string;
-  caption: string;
-};
-
-/** Real business photos (the same ones used on the Google Business Profile). */
-export const galleryImages: GalleryImage[] = [
-  {
-    id: 'truck-front',
-    src: '/images/gallery/sryt-truck-front.webp',
-    width: 640,
-    height: 640,
-    alt: 'Front of a Sri Renuka Yellamma Thalli Packers & Movers truck in Karmanghat, Hyderabad',
-    caption: 'Our branded moving truck',
-  },
-  {
-    id: 'fleet',
-    src: '/images/gallery/sryt-fleet.webp',
-    width: 1400,
-    height: 630,
-    alt: 'Fleet of Sri Renuka Yellamma Thalli Packers & Movers trucks decorated with garlands in Karmanghat, Hyderabad',
-    caption: 'Our fleet, ready for your move',
-  },
-  {
-    id: 'packing-materials',
-    src: '/images/gallery/sryt-packing-materials.webp',
-    width: 1280,
-    height: 577,
-    alt: 'Moving blanket and bubble wrap packing materials used by Sri Renuka Yellamma Thalli Packers & Movers, Karmanghat, Hyderabad',
-    caption: 'Packing materials: blankets, bubble wrap and stretch film',
-  },
-  {
-    id: 'loaded-truck',
-    src: '/images/gallery/sryt-loaded-truck.webp',
-    width: 1280,
-    height: 576,
-    alt: 'Sri Renuka Yellamma Thalli Packers & Movers truck loaded with household goods in Karmanghat, Hyderabad',
-    caption: 'A truck loaded with household goods',
-  },
-  {
-    id: 'office',
-    src: '/images/gallery/sryt-office-karmanghat.webp',
-    width: 1280,
-    height: 576,
-    alt: 'Office entrance of Sri Renuka Yellamma Thalli Packers & Movers at Tapovan Colony, Karmanghat, Hyderabad',
-    caption: 'Our office at Tapovan Colony, Karmanghat',
-  },
-];
+  'Hello, I would like to enquire about packing and moving services with HomeEase Packers & Movers.';

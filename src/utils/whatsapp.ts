@@ -18,7 +18,7 @@ export type QuoteFormData = {
 
 export function buildQuoteMessage(data: QuoteFormData): string {
   const lines = [
-    'Hello, I would like a moving quote from Sri Renuka Yellamma Thalli Packers & Movers.',
+    'Hello, I would like a moving quote from HomeEase Packers & Movers.',
     '',
     `Name: ${data.fullName}`,
     `Phone: ${data.phone}`,

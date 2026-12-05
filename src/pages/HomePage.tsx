@@ -1,6 +1,5 @@
 import { BrandStorySection } from '../components/BrandStorySection';
 import { ContactSection } from '../components/ContactSection';
-import { GallerySection } from '../components/GallerySection';
 import { HeroSection } from '../components/HeroSection';
 import { ProcessSection } from '../components/ProcessSection';
 import { QuoteForm } from '../components/QuoteForm';
@@ -14,8 +13,8 @@ export function HomePage() {
   return (
     <>
       <Seo
-        title="Sri Renuka Yellamma Thalli Packers & Movers | Packers and Movers in Karmanghat, Hyderabad"
-        description="Sri Renuka Yellamma Thalli Packers & Movers - home and office packing and moving services in Hyderabad, based in Karmanghat. Call +91 77994 51430 or WhatsApp for a quote."
+        title="HomeEase Packers & Movers | Packers and Movers in Bandlaguda, Hyderabad"
+        description="HomeEase Packers & Movers - home and office packing and moving services in Hyderabad, based in Bandlaguda. Call +91 77994 51430 or WhatsApp for a quote."
         path="/"
         jsonLd={localBusinessJsonLd()}
       />
@@ -23,7 +22,6 @@ export function HomePage() {
       <TrustStrip />
       <ServicesSection />
       <BrandStorySection />
-      <GallerySection />
       <ProcessSection />
       <WhyChooseUsSection />
       <ServiceAreasSection />
