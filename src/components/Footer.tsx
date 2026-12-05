@@ -33,7 +33,7 @@ export function Footer() {
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-cream/75">
               Practical packing and relocation support for homes and offices in
-              Hyderabad, based in Bandlaguda.
+              Hyderabad, based in Bandlaguda, Nagole.
             </p>
             <address className="mt-6 space-y-2 text-sm not-italic text-cream/80">
               <p className="font-medium text-cream">{business.name}</p>
@@ -134,7 +134,7 @@ export function Footer() {
           <p>
             © {year} {business.name}. All rights reserved.
           </p>
-          <p>Based in Bandlaguda, Hyderabad</p>
+          <p>Based in Bandlaguda, Nagole, Hyderabad</p>
           <a
             href="https://vgrow.ai"
             target="_blank"

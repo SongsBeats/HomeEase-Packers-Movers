@@ -12,7 +12,7 @@ export function ServiceAreasPage() {
     <>
       <Seo
         title="Service Areas | HomeEase Packers & Movers, Hyderabad"
-        description="Packers and movers serving Bandlaguda, Chandrayangutta, Falaknuma, Attapur, Rajendranagar, and surrounding areas of Hyderabad. Check service availability."
+        description="Packers and movers serving Bandlaguda, Nagole, LB Nagar, Uppal, Kothapet, Dilsukhnagar, and surrounding areas of Hyderabad. Check service availability."
         path="/service-areas"
       />
 
@@ -29,7 +29,7 @@ export function ServiceAreasPage() {
             Packers and Movers Across Hyderabad
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-charcoal/75">
-            Based in Bandlaguda, we support local relocation within Hyderabad
+            Based in Anand Nagar, Bandlaguda, Nagole, we support local relocation within Hyderabad
             and nearby neighbourhoods. Coverage can vary by route and schedule —
             please confirm availability for your specific locations.
           </p>
@@ -43,7 +43,7 @@ export function ServiceAreasPage() {
               Neighbourhoods We Commonly Serve
             </h2>
             <p className="mt-3 max-w-2xl text-charcoal/70">
-              These areas are near our base in Bandlaguda.
+              These areas are near our base in Anand Nagar, Bandlaguda, Nagole.
               Contact us to check if we can support your exact route.
             </p>
           </Reveal>

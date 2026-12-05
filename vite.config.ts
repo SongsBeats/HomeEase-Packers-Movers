@@ -34,8 +34,9 @@ function businessJsonLd(): Plugin {
         address: {
           '@type': 'PostalAddress',
           streetAddress: business.address.line1,
-          addressLocality: business.city,
+          addressLocality: `Nagole, ${business.city}`,
           addressRegion: business.state,
+          postalCode: business.postalCode,
           addressCountry: business.country,
         },
         ...(geo.confirmed ? {

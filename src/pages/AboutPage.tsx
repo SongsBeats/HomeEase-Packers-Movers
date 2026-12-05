@@ -12,7 +12,7 @@ export function AboutPage() {
     <>
       <Seo
         title="About Us | HomeEase Packers & Movers"
-        description="Learn about HomeEase Packers & Movers — packing and relocation services based in Bandlaguda, Hyderabad."
+        description="Learn about HomeEase Packers & Movers — packing and relocation services based in Anand Nagar, Bandlaguda, Nagole, Hyderabad."
         path="/about"
       />
 
@@ -39,7 +39,7 @@ export function AboutPage() {
                 {business.name}
               </strong>{' '}
               provides packing and moving support for home and office
-              relocation in Hyderabad. Based in Bandlaguda, we
+              relocation in Hyderabad. Based in Anand Nagar, Bandlaguda, Nagole, we
               work with customers who need practical help organizing a move —
               from packing belongings to loading, transport, and unloading.
             </p>
@@ -75,7 +75,7 @@ export function AboutPage() {
           {[
             {
               title: 'Based Locally',
-              text: 'Operating from Bandlaguda and serving customers across Hyderabad and nearby areas.',
+              text: 'Operating from Bandlaguda, Nagole and serving customers across Hyderabad and nearby areas.',
             },
             {
               title: 'Practical Support',

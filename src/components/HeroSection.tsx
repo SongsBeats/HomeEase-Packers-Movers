@@ -11,7 +11,7 @@ export function HeroSection() {
         <div className="min-w-0 lg:col-span-6">
           <p className="mb-5 inline-flex max-w-full items-center gap-1.5 rounded-full border border-amber/25 bg-amber/10 px-3 py-1 text-[0.62rem] font-semibold tracking-[0.1em] text-amber uppercase sm:gap-2 sm:px-3.5 sm:text-[0.68rem] sm:tracking-[0.14em]">
             <Truck size={13} className="shrink-0" aria-hidden />
-            <span>Packers &amp; Movers · Bandlaguda</span>
+            <span>Packers &amp; Movers · Nagole</span>
           </p>
 
           <h1 className="font-display text-[2.1rem] leading-[1.08] text-balance text-navy sm:text-[2.95rem] lg:text-[3.35rem] xl:text-[3.6rem]">
@@ -46,12 +46,12 @@ export function HeroSection() {
             </Button>
           </div>
 
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-navy/10 pt-5 text-xs font-medium text-charcoal/70">
-            <span className="inline-flex items-center gap-1.5">
-              <MapPin size={14} className="shrink-0 text-amber" aria-hidden />
-              {business.address.line1}, {business.city}
+          <div className="mt-8 flex flex-wrap items-start gap-x-6 gap-y-2 border-t border-navy/10 pt-5 text-xs font-medium text-charcoal/70">
+            <span className="inline-flex items-start gap-1.5">
+              <MapPin size={14} className="mt-0.5 shrink-0 text-amber" aria-hidden />
+              <span>{business.address.line1}, {business.address.line2}</span>
             </span>
-            <span className="inline-flex items-center gap-1.5">
+            <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
               <Clock size={14} className="shrink-0 text-amber" aria-hidden />
               Open Daily · 6:00 AM – 10:00 PM
             </span>
@@ -73,7 +73,7 @@ export function HeroSection() {
             <div className="flex items-center justify-between gap-3 border-t border-navy/10 bg-navy px-4 py-3.5 text-cream sm:px-5">
               <div className="min-w-0">
                 <p className="text-[0.62rem] font-semibold tracking-[0.16em] text-gold uppercase">
-                  Bandlaguda Dispatch
+                  Bandlaguda · Nagole Dispatch
                 </p>
                 <p className="text-xs leading-snug font-medium text-cream/90">
                   Home · Office · Door-to-Door Moving

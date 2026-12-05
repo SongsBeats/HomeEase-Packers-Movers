@@ -15,8 +15,8 @@ export function ContactPage() {
   return (
     <>
       <Seo
-        title="Contact Us | HomeEase Packers & Movers, Bandlaguda, Hyderabad"
-        description="Contact HomeEase Packers & Movers in Bandlaguda, Hyderabad. Call +91 77994 51430 or request a quote on WhatsApp."
+        title="Contact Us | HomeEase Packers & Movers, Bandlaguda, Nagole, Hyderabad"
+        description="Contact HomeEase Packers & Movers in Anand Nagar, Bandlaguda, Nagole, Hyderabad. Call +91 77994 51430 or request a quote on WhatsApp."
         path="/contact"
         jsonLd={localBusinessJsonLd()}
       />

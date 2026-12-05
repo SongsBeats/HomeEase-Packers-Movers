@@ -25,7 +25,7 @@ export function ServiceAreasSection({
               Moving Across Hyderabad.
             </h2>
             <p className="mt-4 max-w-lg text-base leading-relaxed text-charcoal/75">
-              Planning a move around Bandlaguda? Contact us to discuss your
+              Planning a move around Bandlaguda or Nagole? Contact us to discuss your
               relocation requirements and check service availability in your
               area.
             </p>

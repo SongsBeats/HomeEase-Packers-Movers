@@ -13,7 +13,7 @@ export function ServicesPage() {
     <>
       <Seo
         title="Packing and Moving Services in Hyderabad | HomeEase Packers & Movers"
-        description="Home shifting, office relocation, packing, loading, and local moving services from HomeEase Packers & Movers in Bandlaguda, Hyderabad."
+        description="Home shifting, office relocation, packing, loading, and local moving services from HomeEase Packers & Movers in Bandlaguda, Nagole, Hyderabad."
         path="/services"
       />
 

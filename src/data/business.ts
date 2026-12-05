@@ -8,22 +8,23 @@ export const business = {
   whatsappUrl: 'https://wa.me/917799451430',
   email: null as string | null,
   address: {
-    line1: 'H.NO 12-1-526/3, Bandlaguda',
-    line2: 'Hyderabad, Telangana',
+    line1: 'H.No. 12-1-526/3, Anand Nagar, Bandlaguda',
+    line2: 'Nagole, Hyderabad, Telangana – 500068',
     country: 'India',
-    full: 'H.NO 12-1-526/3, Bandlaguda, Hyderabad, Telangana, India.',
+    full: 'H.No. 12-1-526/3, Anand Nagar, Bandlaguda, Nagole, Hyderabad, Telangana – 500068, India.',
   },
   city: 'Hyderabad',
-  locality: 'Bandlaguda',
+  locality: 'Bandlaguda, Nagole',
   state: 'Telangana',
+  postalCode: '500068',
   country: 'IN',
   description:
-    'Packing and moving services for home and office relocation in Hyderabad, based in Bandlaguda.',
+    'Packing and moving services for home and office relocation in Hyderabad, based in Anand Nagar, Bandlaguda, Nagole.',
   // Replace with the Google Business Profile share link once the listing is live.
   mapEmbedUrl:
-    'https://www.google.com/maps?q=H.NO+12-1-526/3,+Bandlaguda,+Hyderabad,+Telangana&output=embed',
+    'https://www.google.com/maps?q=H.No.+12-1-526/3,+Anand+Nagar,+Bandlaguda,+Nagole,+Hyderabad,+Telangana+500068&output=embed',
   directionsUrl:
-    'https://www.google.com/maps/search/?api=1&query=H.NO+12-1-526/3,+Bandlaguda,+Hyderabad,+Telangana',
+    'https://www.google.com/maps/search/?api=1&query=H.No.+12-1-526/3,+Anand+Nagar,+Bandlaguda,+Nagole,+Hyderabad,+Telangana+500068',
 } as const;
 
 export const navLinks = [
@@ -35,16 +36,16 @@ export const navLinks = [
 ] as const;
 
 export const serviceAreas = [
-  'Bandlaguda',
-  'Chandrayangutta',
-  'Falaknuma',
-  'Barkas',
-  'Santoshnagar',
-  'Charminar',
-  'Malakpet',
-  'Attapur',
-  'Rajendranagar',
-  'Mehdipatnam',
+  'Bandlaguda, Nagole',
+  'Nagole',
+  'Anand Nagar',
+  'Mansoorabad',
+  'LB Nagar',
+  'Uppal',
+  'Kothapet',
+  'Dilsukhnagar',
+  'Habsiguda',
+  'Boduppal',
 ] as const;
 
 export type ServiceItem = {
@@ -85,7 +86,7 @@ export const services: ServiceItem[] = [
     number: '03',
     title: 'Local Moving',
     description:
-      'Relocation services within Hyderabad and nearby areas served from Bandlaguda.',
+      'Relocation services within Hyderabad and nearby areas served from Bandlaguda, Nagole.',
     whatsappMessage:
       'Hello, I would like to discuss a local moving enquiry within Hyderabad.',
   },

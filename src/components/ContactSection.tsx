@@ -19,7 +19,7 @@ export function ContactSection() {
           </h2>
           <p className="mt-4 max-w-md text-base leading-relaxed text-charcoal/75">
             Call or message us to share your relocation details. We are based in
-            Bandlaguda and serve customers across Hyderabad.
+            Bandlaguda, Nagole and serve customers across Hyderabad.
           </p>
 
           <dl className="mt-8 space-y-5 text-sm">
